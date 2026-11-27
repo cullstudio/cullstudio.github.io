@@ -1,0 +1,5 @@
+Options -Indexes
+AddType application/octet-stream .exe
+<FilesMatch "\.exe$">
+  Header set Content-Disposition attachment
+</FilesMatch>
